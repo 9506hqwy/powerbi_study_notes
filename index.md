@@ -8,7 +8,15 @@ numbered: 4
 ---
 
 power-query/index
+dax/index
+relationship/index
 ```
+
+## テーマ
+
+JSON ファイルでフォントサイズや背景色などを設定できる。
+
+JSON のスキーマは [Report theme JSON schema](https://github.com/microsoft/powerbi-desktop-samples/blob/main/Report%20Theme%20JSON%20Schema/README.md) にある。
 
 ## レポートサンプル
 
